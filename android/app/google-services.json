@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "450513727031",
+    "project_id": "assignment-2-1316b",
+    "storage_bucket": "assignment-2-1316b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450513727031:android:e43cc6d0bc195c4f7d59b2",
+        "android_client_info": {
+          "package_name": "com.fastnuces.fast_forums"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpDQPdSRok7evV2U16STTHawuPc2X2wWw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
