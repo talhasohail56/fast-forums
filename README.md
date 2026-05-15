@@ -142,13 +142,9 @@ Both test commands run offline — no real Firebase project required.
 
 ## Screenshots
 
-Add screenshots / a demo video to the `docs/` folder and reference them here:
+App running against the live Firebase project (`assignment-2-1316b`). Full set in [`docs/`](docs/).
 
-- `docs/login.png`
-- `docs/topics.png`
-- `docs/create_topic.png`
-- `docs/topic_detail.png`
-- `docs/demo.mp4`
+A short demo video is in `docs/demo.mp4` once attached.
 
 ## Acknowledgements
 
